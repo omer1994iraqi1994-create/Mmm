@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">مكافآت وأرباح</string>
+    <string name="app_name_en">Makafat Rewards</string>
+    <string name="app_tagline_ar">اكسب نقاطاً حقيقية بسجل مالي شفاف وآمن</string>
+    <string name="app_tagline_en">Earn real rewards backed by a transparent ledger</string>
+    <string name="cd_brand_logo">شعار تطبيق مكافآت وأرباح</string>
+    <string name="cd_hero_banner">خلفية البطاقة المالية الزمردية</string>
+    <string name="cd_kyc_id_preview">معاينة صورة وثيقة الهوية</string>
+    <string name="cd_kyc_selfie_preview">معاينة صورة السيلفي للتحقق</string>
+    <string name="cd_language_switch">تبديل اللغة بين العربية والإنجليزية</string>
+    <string name="cd_copy_code">نسخ الرمز</string>
+    <string name="cd_refresh_scan">إعادة فحص أمان الجهاز</string>
+    <string name="cd_toggle_password">إظهار أو إخفاء كلمة المرور</string>
+    <string name="cd_close_sheet">إغلاق النافذة</string>
+</resources>
